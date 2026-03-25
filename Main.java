@@ -1,10 +1,3 @@
-import java.util.Scanner;
-
-public class Main {
-    public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        Shape shape = null;
-        Volume volumeShape = null;
 
         while (true) {
             System.out.println("\n=== Shape Menu ===");
